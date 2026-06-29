@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Menu | SWEETDO Donuts</title>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                SWEETDO
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+            </ul>
+
+            <a href="delivery.html" class="nav-btn">
+                Order Now
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="page-hero">
+
+        <span>Our Menu</span>
+
+        <h1>Fresh Donuts <br>Made With Love</h1>
+
+        <p>
+            Every donut is handcrafted using premium ingredients,
+            topped with delicious flavors you'll love.
+        </p>
+
+    </section>
+
+    <!-- ================= CATEGORY ================= -->
+
+    <section class="category">
+
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="classic">Classic</button>
+        <button data-filter="premium">Premium</button>
+        <button data-filter="filled">Filled</button>
+
+    </section>
+
+    <!-- ================= MENU GRID ================= -->
+
+    <section class="menu-grid">
+
+        <div class="menu-card" data-category="classic">
+
+            <span class="badge">Best Seller</span>
+
+            <img src="assets/pinkdream.png" alt="Pink Dream">
+
+            <h3>Pink Dream</h3>
+
+            <p>Strawberry glaze with colorful sprinkles.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Pink Dream" data-single="67.500" data-box="360.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="premium">
+
+            <img src="assets/chocobliss.png" alt="Chocolate Bliss">
+
+            <h3>Chocolate Bliss</h3>
+
+            <p>Chocolate glaze with almond topping.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Chocolate Bliss" data-single="78.000" data-box="420.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="filled">
+
+            <span class="badge">New</span>
+
+            <img src="assets/berry.png" alt="Berry Love">
+
+            <h3>Berry Love</h3>
+
+            <p>Blueberry glaze with fresh berries.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Berry Love" data-single="73.500" data-box="390.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="filled">
+
+            <img src="assets/vanilla.png" alt="Vanilla Cream">
+
+            <h3>Vanilla Cream</h3>
+
+            <p>Filled with smooth vanilla cream.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Vanilla Cream" data-single="75.000" data-box="405.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="premium">
+
+            <img src="assets/matcha.png" alt="Matcha Ring">
+
+            <h3>Matcha Ring</h3>
+
+            <p>Japanese matcha with white chocolate.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Matcha Ring" data-single="84.000" data-box="450.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="classic">
+
+            <img src="assets/classic.png" alt="Classic Glaze">
+
+            <h3>Classic Glaze</h3>
+
+            <p>Soft donut with original sugar glaze.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Classic Glaze" data-single="58.500" data-box="315.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="premium">
+
+            <img src="assets/caramel.png" alt="Caramel Delight">
+
+            <h3>Caramel Delight</h3>
+
+            <p>Salted caramel glaze with crushed toffee bits.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Caramel Delight" data-single="80.000" data-box="430.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="classic">
+
+            <img src="assets/lemon.png" alt="Lemon Zest">
+
+            <h3>Lemon Zest</h3>
+
+            <p>Bright lemon glaze with sugar coating.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Lemon Zest" data-single="69.000" data-box="370.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="filled">
+
+            <span class="badge">Popular</span>
+
+            <img src="assets/cookies.png" alt="Cookies & Cream">
+
+            <h3>Cookies & Cream</h3>
+
+            <p>Crushed cookies mixed in smooth cream filling.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Cookies & Cream" data-single="82.500" data-box="445.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="filled">
+
+            <img src="assets/coco.png" alt="Coconut Paradise">
+
+            <h3>Coconut Paradise</h3>
+
+            <p>Toasted coconut with tropical fruit flavors.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Coconut Paradise" data-single="76.500" data-box="410.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="premium">
+
+            <img src="assets/espresso.png" alt="Espresso Dream">
+
+            <h3>Espresso Dream</h3>
+
+            <p>Rich espresso glaze with coffee cream.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Espresso Dream" data-single="85.500" data-box="460.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card" data-category="classic">
+
+            <img src="assets/maple.png" alt="Maple Cinnamon">
+
+            <h3>Maple Cinnamon</h3>
+
+            <p>Maple glaze with warm cinnamon spice.</p>
+
+            <div class="price-row">
+
+                <button class="btn-details" data-name="Maple Cinnamon" data-single="71.000" data-box="380.000">
+                    Details
+                </button>
+
+                <button>
+                    <i class="ri-add-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <div class="cta-content">
+
+            <h2>
+                Can't Decide?
+            </h2>
+
+            <p>
+                Try our Signature Donut Box with 6 handpicked favorites.
+            </p>
+
+            <a href="delivery.html" class="btn-primary">
+                Order Now
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>SWEETDO</h2>
+
+            <p>
+                Bringing sweetness to every moment.
+            </p>
+
+            <div class="social">
+                <i class="ri-instagram-line"></i>
+                <i class="ri-facebook-circle-line"></i>
+                <i class="ri-twitter-x-line"></i>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 SWEETDO Donuts. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
